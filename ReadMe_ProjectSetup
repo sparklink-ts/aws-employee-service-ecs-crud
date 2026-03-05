@@ -1,0 +1,66 @@
+
+
+    ***************  Employee Service CRUD Implementation using AWS - Version : 2.0.1  *******************
+
+Technologies Used : Java 17, Spring Boot, Microservices, Hibernate
+AWS Services used : EC2 Instances, S3, Launch Templates, Volumes, Security Groups, Elastic IPs, Load Balancers,
+                    Target Groups, Auto Scaling Groups, Elastic Beanstalk (Deployments), CodeBuild (Build),
+                    CodePipeline (CI/CD - Pipeline), Simple Notification Service (SNS - EMail Service for
+                    Manual Approval)
+
+
+    //***********  REST API Call *********************//
+
+    # Tomcat Default Port
+    Public Facing Port - 8080 : http://localhost:8080/rest-api-employee-services/getEmployeeServicesDeployments
+                                http://localhost:8080/rest-api-employee-services/getEmployeeDetails
+
+    //***********  AWS Microservice API Call *********************//
+
+    # AWS Elastic Beanstalk Default Port
+    Public Facing Port - 5000 : http://localhost:5000/rest-api-employee-services/getEmployeeServicesDeployments
+                                http://localhost:5000/rest-api-employee-services/getEmployeeDetails
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	http://localhost:8080/rest-api-employee-services/callEmployeeServices
+
+	http://localhost:8080/rest-api-employee-services/getAllEmployee
+
+	http://localhost:8080/rest-api-employee-services/getEmployeeDetails
+
+  	http://localhost:8080/rest-api-employee-services/getEmployeeDetailsById/1001
+
+  	http://localhost:8080/rest-api-employee-services/addEmployeeDetails
+
+  	http://localhost:8080/rest-api-employee-services/updateEmployeeDetails
+
+  	http://localhost:8080/rest-api-employee-services/updateEmployeeDetailsById/1001
+
+  	http://localhost:8080/rest-api-employee-services/deleteEmployeeDetails/2000
+
+
+    //***********  HCQL Call *********************//
+    http://192.168.152.220:8080/rest-api-employee-services/CallHCQLQueries
+
+    //***********  @NamedQuery Call **************//
+  	http://localhost:8080/rest-api-employee-services/getEmployeeDetailsByName/Mithun Majumdar
+
+  	//***********  Global Exceptions *************//
+  	http://localhost:8080/rest-api-employee-services/getEmployeeDetailsById/100000
+  	http://localhost:8080/rest-api-employee-services/getEmployeeDetailsByName/aksah
+
+    //***** Get Complete Employee Details from Employee DB, Address DB and Department DB ****************//
+	http://localhost:8080/rest-api-employee-services/getEmployeeCompleteDetails
